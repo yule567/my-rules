@@ -1,13 +1,4 @@
 # NAME: CN Domain Direct
-# 中国域名直连规则集（自维护）
-# 仅放域名规则，不放 IP 网段。
-# 在 OpenClash / Mihomo 的 classical rule-provider 中使用。
-# 示例：
-# DOMAIN-SUFFIX,example.cn
-# DOMAIN,api.example.com
-
-# 中国国家/地区顶级域名
-DOMAIN-SUFFIX,cn
 
 # 常用国内互联网服务
 DOMAIN,szminorshort.weixin.qq.com
