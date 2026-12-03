@@ -10,6 +10,7 @@
 DOMAIN-SUFFIX,cn
 
 # 常用国内互联网服务
+DOMAIN,szminorshort.weixin.qq.com
 DOMAIN-SUFFIX,baidu.com
 DOMAIN-SUFFIX,bdstatic.com
 DOMAIN-SUFFIX,bilibili.com
