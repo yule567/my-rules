@@ -1,6 +1,4 @@
-# NAME: CN Domain Direct
-
-# 常用国内互联网服务
+# NAME: CN Domain
 DOMAIN,szminorshort.weixin.qq.com
 DOMAIN-SUFFIX,baidu.com
 DOMAIN-SUFFIX,bdstatic.com
