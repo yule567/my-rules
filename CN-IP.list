@@ -1,0 +1,9 @@
+# NAME: China IP Direct
+# 中国 IP 直连规则集（自维护）
+# 仅填写 IP 网段，不要填写域名。
+# IPv4 示例：
+# IP-CIDR,1.2.3.0/24,no-resolve
+# IPv6 示例：
+# IP-CIDR6,2001:db8::/32,no-resolve
+#
+# 请在下方添加你确认需要直连的中国大陆 IP 网段。
