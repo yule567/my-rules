@@ -24,3 +24,8 @@ DOMAIN,gromelink-link-sg.sgameglobal.com.cdn.cloudflare.net
 DOMAIN,gromelink-mgr.sgameglobal.com
 IP-CIDR,43.134.31.242/32,no-resolve
 IP-CIDR,43.160.146.99/32,no-resolve
+DOMAIN,gromelink-link-sg.2c450f6kyrw9.eo.dnse3.com
+DOMAIN,gromelink-link-sg.sgameglobal.com.cdn.cloudflare.net
+DOMAIN,gromelink-mgr.sgameglobal.com
+IP-CIDR,43.134.31.242/32,no-resolve
+IP-CIDR,43.160.146.99/32,no-resolve
