@@ -1,31 +1,24 @@
 # 王者荣耀国际服
-DOMAIN-KEYWORD,sgameglobal
-DOMAIN-SUFFIX,sgameglobal.com
-DOMAIN-SUFFIX,globalconnetct.com
+
+# DOMAIN
 DOMAIN,qoshow.gcloudsdk.com
-DOMAIN-SUFFIX,globalconnetct.com
+DOMAIN,gromelink-link-sg.2c450f6kyrw9.eo.dnse3.com
+DOMAIN,gromelink-link-sg.sgameglobal.com.cdn.cloudflare.net
+DOMAIN,gromelink-mgr.sgameglobal.com
+
+# DOMAIN-KEYWORD
+DOMAIN-KEYWORD,sgameglobal
+
+# DOMAIN-SUFFIX
 DOMAIN-SUFFIX,sgameglobal.com
-DOMAIN-SUFFIX,gcloudsdk.com
-DOMAIN-SUFFIX,gcloudcs.com
 DOMAIN-SUFFIX,globalconnetct.com
-DOMAIN-SUFFIX,sgameglobal.com
 DOMAIN-SUFFIX,gcloudsdk.com
 DOMAIN-SUFFIX,gcloudcs.com
 DOMAIN-SUFFIX,whinbrook.com
+
+# IP-CIDR
 IP-CIDR,162.62.125.251/32,no-resolve
 IP-CIDR,43.134.226.28/32,no-resolve
 IP-CIDR,43.160.146.80/32,no-resolve
-IP-CIDR,162.62.125.251/32,no-resolve
-IP-CIDR,43.134.226.28/32,no-resolve
-IP-CIDR,43.160.146.80/32,no-resolve
-IP-CIDR,162.62.125.251/32,no-resolve
-DOMAIN,gromelink-link-sg.2c450f6kyrw9.eo.dnse3.com
-DOMAIN,gromelink-link-sg.sgameglobal.com.cdn.cloudflare.net
-DOMAIN,gromelink-mgr.sgameglobal.com
-IP-CIDR,43.134.31.242/32,no-resolve
-IP-CIDR,43.160.146.99/32,no-resolve
-DOMAIN,gromelink-link-sg.2c450f6kyrw9.eo.dnse3.com
-DOMAIN,gromelink-link-sg.sgameglobal.com.cdn.cloudflare.net
-DOMAIN,gromelink-mgr.sgameglobal.com
 IP-CIDR,43.134.31.242/32,no-resolve
 IP-CIDR,43.160.146.99/32,no-resolve
