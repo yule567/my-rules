@@ -17,10 +17,7 @@ DOMAIN-SUFFIX,gcloudcs.com
 DOMAIN-SUFFIX,whinbrook.com
 
 # IP-CIDR
-IP-CIDR,100.231.154.61/32,no-resolve
-IP-CIDR,162.62.125.251/32,no-resolve
-IP-CIDR,43.134.226.28/32,no-resolve
-IP-CIDR,43.160.146.80/32,no-resolve
-IP-CIDR,43.134.31.242/32,no-resolve
-IP-CIDR,43.160.146.99/32,no-resolve
-IP-CIDR,43.160.146.133/32,no-resolve
+IP-CIDR,43.134.0.0/16,no-resolve
+IP-CIDR,43.160.0.0/16,no-resolve
+IP-CIDR,162.62.0.0/16,no-resolve
+IP-CIDR,100.231.0.0/16,no-resolve
