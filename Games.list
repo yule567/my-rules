@@ -8,6 +8,7 @@ IP-CIDR,43.160.0.0/16,no-resolve
 IP-CIDR,162.62.0.0/16,no-resolve
 IP-CIDR,100.231.0.0/16,no-resolve
 IP-CIDR,54.94.0.0/16,no-resolve
+IP-CIDR,54.207.0.0/16,no-resolve
 IP-CIDR,54.233.0.0/16,no-resolve
 DOMAIN,qoshow.gcloudsdk.com
 DOMAIN,gromelink-mgr.sgameglobal.com
