@@ -10,8 +10,6 @@ IP-CIDR,100.231.0.0/16,no-resolve
 IP-CIDR,54.94.0.0/16,no-resolve
 IP-CIDR,54.207.0.0/16,no-resolve
 IP-CIDR,54.233.0.0/16,no-resolve
-DOMAIN,qoshow.gcloudsdk.com
-DOMAIN,gromelink-mgr.sgameglobal.com
 DOMAIN,gromelink-link-sg.2c450f6kyrw9.eo.dnse3.com
 DOMAIN,gromelink-link-sg.sgameglobal.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,hok5v5.com
@@ -22,5 +20,3 @@ DOMAIN-SUFFIX,whinbrook.com
 DOMAIN-SUFFIX,sgameglobal.com
 DOMAIN-SUFFIX,honorofkings.com
 DOMAIN-SUFFIX,globalconnetct.com
-DOMAIN-KEYWORD,sgameglobal
-
