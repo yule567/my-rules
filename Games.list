@@ -12,6 +12,7 @@ IP-CIDR,54.207.0.0/16,no-resolve
 IP-CIDR,54.233.0.0/16,no-resolve
 DOMAIN,gromelink-link-sg.2c450f6kyrw9.eo.dnse3.com
 DOMAIN,gromelink-link-sg.sgameglobal.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,listdl.com
 DOMAIN-SUFFIX,hok5v5.com
 DOMAIN-SUFFIX,gcloudcs.com
 DOMAIN-SUFFIX,vasdgame.com
@@ -21,6 +22,8 @@ DOMAIN-SUFFIX,whinbrook.com
 DOMAIN-SUFFIX,sgameglobal.com
 DOMAIN-SUFFIX,honorofkings.com
 DOMAIN-SUFFIX,globalconnetct.com
+DOMAIN-SUFFIX,anticheatexpert.com
+
 
 
 
