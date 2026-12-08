@@ -11,6 +11,7 @@ IP-CIDR,52.67.0.0/16,no-resolve
 IP-CIDR,54.94.0.0/16,no-resolve
 IP-CIDR,54.207.0.0/16,no-resolve
 IP-CIDR,54.233.0.0/16,no-resolve
+IP-CIDR,30.18.0.0/16,no-resolve
 DOMAIN,gromelink-link-sg.2c450f6kyrw9.eo.dnse3.com
 DOMAIN,gromelink-link-sg.sgameglobal.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,listdl.com
