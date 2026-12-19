@@ -15,13 +15,13 @@ DOMAIN-SUFFIX,binance.info
 DOMAIN-KEYWORD,binance
 
 # NAME: OKX
-DOMAIN-SUFFIX,okex.com 
+DOMAIN-SUFFIX,okex.com
 DOMAIN-SUFFIX,oklink.com
 DOMAIN-SUFFIX,okx.com
-DOMAIN-SUFFIX,okx-httpdns.com 
+DOMAIN-SUFFIX,okx-httpdns.com
+DOMAIN-SUFFIX,okx-doh.com
 DOMAIN-SUFFIX,okx.cab
 DOMAIN-SUFFIX,okex.org
-DOMAIN-SUFFIX,walletconnect.com
 DOMAIN-KEYWORD,okx
 DOMAIN-KEYWORD,okex
 
